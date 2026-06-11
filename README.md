@@ -7,7 +7,7 @@
 *An opinionated, agentic SDLC harness that stands up a Business Technologist — junior or senior — in hours.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-&nbsp;[![Layers](https://img.shields.io/badge/layers-judgment·process·memory·maps-555.svg)](#layout)
+&nbsp;[![Layers](https://img.shields.io/badge/layers-judgment·process·skills·memory·maps-555.svg)](#layout)
 &nbsp;[![Status](https://img.shields.io/badge/status-v0.1-blue.svg)](#)
 
 </div>
@@ -41,6 +41,21 @@ A junior with dev skill writes clean code. A junior whose harness *also* carries
 
 > Install the harness, fill in the context once, and the whole team makes business-wise decisions by Tuesday.
 
+## The verbs
+
+Judgment, process, memory, and maps are what a new person *knows*. [`skills/`](skills/README.md)
+are what they *do* — one runnable workflow per step of the chain (`/evaluate`, `/new`,
+`/architect`, `/plan`, `/build`, `/quality`, `/release`, `/retro`) and per beat of the cadence
+(`/core`, `/status`, `/todo`, `/triage`, `/audit`). A skill removes decisions: it tells the
+operator exactly what to do, what blocks them, and where the work goes next — so a junior or an
+agent can run it on day one.
+
+[`/new`](skills/new/SKILL.md) is the deep one: a multi-agent **product factory** that scores an
+opportunity against the business model stored in your repo, produces a **PRD/spec**, and — only
+once a human signs off — starts the engineering layer running **spec-driven** against that spec.
+A person signs at both ends: before the build begins, and again at staging before it ships. The
+skills ship as neutral forms; your loaded judgment is your private fill.
+
 ## The one-hour path
 
 | | Step | Time |
@@ -49,6 +64,7 @@ A junior with dev skill writes clean code. A junior whose harness *also* carries
 | 2 | **Fill in** [`constitution/COMPANY_CONTEXT.template.md`](constitution/COMPANY_CONTEXT.template.md) — your business, your per-role filters. | 20 min |
 | 3 | **Skim** [`process/PHASES.md`](process/PHASES.md) and [`process/CADENCE.md`](process/CADENCE.md) — how work moves. | 15 min |
 | 4 | **Wire** the two MCPs per [`environment/INSTALL.md`](environment/INSTALL.md) — code intelligence + agent memory. | 15 min |
+| 5 | **Skim** [`skills/README.md`](skills/README.md), then run [`/core`](skills/core/SKILL.md) to ground — the verbs drive the rest. | — |
 
 You are now contributing.
 
@@ -63,6 +79,7 @@ You are now contributing.
 ```
 constitution/   the fixed floor + the business-context engine   (judgment)
 process/        phase chain, gates, QA, cadence, escape hatch   (safety)
+skills/         the verbs — one runnable workflow per phase/beat (execution)
 memory/         the read-at-preflight / write-at-retro flywheel (history)
 environment/    install + the two MCPs, wired and empty         (maps)
 gotchas/        hard-won lessons, in a reusable format          (scar tissue)
