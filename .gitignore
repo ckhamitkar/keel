@@ -1,0 +1,12 @@
+# keel ships forms, never answers. Private fills never get committed.
+**/COMPANY_CONTEXT.local.md
+**/MEMORY.local.md
+**/chronicle/
+**/*.local.md
+
+# Build / env noise
+node_modules/
+dist/
+.DS_Store
+.env
+*.local
